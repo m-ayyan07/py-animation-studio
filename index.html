@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10110f" />
+    <meta
+      name="description"
+      content="Ayyan's original interactive animation collection: tiny worlds made with code."
+    />
+    <title>Motion Garden — Ayyan's Animation Studio</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Motion Garden home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-name">AYYAN<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#studio">Studio</a>
+        <a href="#collection">Collection</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-cta" href="#collection">Explore the work <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-light"></span> AN ORIGINAL CREATIVE-CODE COLLECTION</p>
+          <h1 id="hero-title">Little worlds,<br />set in <em>motion.</em></h1>
+          <p class="hero-description">
+            A collection of playful experiments made from color, code, and curiosity.
+            Pick a scene, make it yours, and watch it come alive.
+          </p>
+          <a class="text-link" href="#studio">
+            <span class="link-icon" aria-hidden="true">✳</span>
+            Step into the studio
+            <span class="link-arrow" aria-hidden="true">↓</span>
+          </a>
+          <div class="hero-meta">
+            <span>12 ORIGINAL STUDIES</span>
+            <span class="meta-divider"></span>
+            <span>MADE BY AYYAN</span>
+          </div>
+        </div>
+
+        <section class="studio-card" id="studio" aria-labelledby="studio-title">
+          <div class="studio-topline">
+            <div class="live-label"><span class="live-pulse"></span> THE MOTION STUDIO</div>
+            <span class="scene-count" id="scene-count">STUDY 01 / 12</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas
+              id="art-canvas"
+              aria-label="Interactive animated artwork. Move the pointer to influence the scene and click to add a sparkle."
+            ></canvas>
+            <div class="canvas-grain" aria-hidden="true"></div>
+            <div class="canvas-label">
+              <span class="canvas-label-index" id="scene-index">01</span>
+              <div>
+                <h2 id="studio-title">A pair of curious eyes</h2>
+                <p id="scene-description">A little light follows wherever you look.</p>
+              </div>
+            </div>
+            <span class="canvas-instruction">MOVE &nbsp;·&nbsp; CLICK FOR SPARKLES</span>
+          </div>
+          <div class="studio-controls">
+            <label class="select-wrap">
+              <span class="sr-only">Choose artwork palette</span>
+              <select id="palette-select" aria-label="Choose artwork palette">
+                <option value="saffron">Saffron dusk</option>
+                <option value="orchid">Orchid night</option>
+                <option value="lagoon">Lagoon glow</option>
+              </select>
+            </label>
+            <div class="control-buttons">
+              <button id="upload-button" class="control-button upload-button" type="button" hidden>
+                <span aria-hidden="true">↑</span> Choose image
+              </button>
+              <input id="image-input" type="file" accept="image/*" hidden />
+              <button id="trail-button" class="control-button icon-control" type="button" aria-pressed="true" aria-label="Hide light trail">
+                <span aria-hidden="true">✳</span>
+              </button>
+              <button id="random-button" class="control-button icon-control" type="button" aria-label="Choose a random scene">
+                <span aria-hidden="true">⤨</span>
+              </button>
+              <button id="pause-button" class="control-button icon-control" type="button" aria-pressed="false" aria-label="Pause animation">
+                <span id="pause-icon" aria-hidden="true">Ⅱ</span>
+              </button>
+            </div>
+          </div>
+          <p class="studio-status" id="studio-status" aria-live="polite"></p>
+        </section>
+        <div class="hero-index" aria-hidden="true">AYYAN / CREATIVE CODE — 2026</div>
+      </section>
+
+      <section class="collection-section" id="collection" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="status-light"></span> BROWSE THE COLLECTION</p>
+            <h2 id="collection-title">Pick a little <em>world.</em></h2>
+          </div>
+          <p class="section-aside">Twelve experiments. One curious mind.<br />Choose any card to change the scene.</p>
+        </div>
+        <div class="collection-grid" id="collection-grid" aria-label="Animation studies"></div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-title">
+          <p class="eyebrow"><span class="status-light"></span> MADE FROM SCRATCH</p>
+          <h2 id="about-title">A playground for<br /><em>ideas in motion.</em></h2>
+        </div>
+        <p class="about-copy">
+          Motion Garden is an original collection of browser-native animation studies.
+          Every shape and movement is drawn with code. Portrait mode works locally in
+          your browser: your image stays on your device and is never uploaded.
+        </p>
+        <div class="about-baseline">
+          <span>CANVAS, COLOR & CURIOSITY</span>
+          <a href="#top">BACK TO THE GARDEN <span aria-hidden="true">↑</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#top">MOTION GARDEN<span>.</span></a>
+      <p>An original animation collection by Ayyan</p>
+      <span>KEEP MAKING THINGS MOVE&nbsp; ✳</span>
+    </footer>
+  </body>
+</html>
